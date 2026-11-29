@@ -10,7 +10,7 @@ Download Golden Wall (الجدار الذهبي) - Free No-Root Firewall &amp; A
 ---
 
 ## 📥 Download Golden Wall APK | تحميل تطبيق الجدار الذهبي
-* **Latest Release (الإصدار الأخير):** [Download Golden Wall APK (`app-release.apk`)](https://github.com/tahaaljouned/Golden-Wall-No-Root-Firewall/releases/latest)
+* **Latest Release (الإصدار الأخير):** [Download Golden Wall APK (`Golden Wall.apk`)](https://github.com/tahaaljouned/Golden-Wall-No-Root-Firewall/releases/latest)
 * **Package Name:** `com.goldenwall.app`
 * **Platform:** Android (No Root Required)
 
